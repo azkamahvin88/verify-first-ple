@@ -1,0 +1,25 @@
+To find the requested values, we use the standard structural engineering formulas for a simply-supported beam with a uniformly distributed load.
+
+**Given Data:**
+*   Span ($L$) = $6.0\text{ m}$
+*   Uniform load ($w$) = $12\text{ kN/m}$
+*   Yield strength ($f_y$) = $355\text{ MPa}$
+*   Allowable bending stress ($\sigma_{all}$) = $0.6 \times f_y = 0.6 \times 355 = 213\text{ MPa}$ (or $21.3\text{ kN/cm}^2$)
+*   Elastic modulus ($E$) = $200\text{ GPa} = 200 \times 10^3\text{ kN/mm}^2$
+*   Moment of Inertia ($I$) = $4440\text{ cm}^4 = 4440 \times 10^4\text{ mm}^4$
+
+**1. Maximum Bending Moment ($M_{max}$):**
+$$M_{max} = \frac{w \cdot L^2}{8} = \frac{12\text{ kN/m} \times (6.0\text{ m})^2}{8} = 54\text{ kN}\cdot\text{m}$$
+
+**2. Required Section Modulus ($W_{req}$):**
+$$W_{req} = \frac{M_{max}}{\sigma_{all}} = \frac{54\text{ kNm}}{213\text{ MPa}} = \frac{54 \times 10^2\text{ kN}\cdot\text{cm}}{21.3\text{ kN/cm}^2} \approx 253.52\text{ cm}^3$$
+
+**3. Deflection ($\delta$):**
+$$\delta = \frac{5 \cdot w \cdot L^4}{384 \cdot E \cdot I}$$
+Convert units to mm and N:
+*   $w = 12\text{ N/mm}$
+*   $L = 6000\text{ mm}$
+*   $E = 200,000\text{ N/mm}^2$
+*   $I = 4440 \times 10^4\text{ mm}^4$
+
+$$\delta = \frac{5 \times 12 \times (6000)^4}{384 \times 200,000 \times (4440 \times 10^4)} = \frac{5 \times 1

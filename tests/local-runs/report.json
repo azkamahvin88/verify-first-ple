@@ -1,0 +1,50 @@
+{
+  "beam": {
+    "ok": true,
+    "done": true,
+    "error": null,
+    "requests": 12,
+    "malformed": 0,
+    "model_calls": 11,
+    "grade": 1.0,
+    "failed_checks": [],
+    "seconds": 2.0,
+    "final_message": "Wrote output/report.md and output/results.json. Beam: Mmax 54.0 kNm, S_req 253.5 cm3, section UB 254x146x31, deflection 22.8 mm vs 25.0 mm limit, shear 36.0 kN vs 280 kN. All checks PASS."
+  },
+  "beam-bad": {
+    "ok": true,
+    "done": true,
+    "error": null,
+    "requests": 18,
+    "malformed": 0,
+    "model_calls": 15,
+    "grade": 1.0,
+    "failed_checks": [],
+    "seconds": 2.0,
+    "final_message": "Fixed output/report.md: deflection corrected to 22.8 mm, verdict changed to PASS. All other numbers unchanged."
+  },
+  "cable": {
+    "ok": true,
+    "done": true,
+    "error": null,
+    "requests": 12,
+    "malformed": 0,
+    "model_calls": 11,
+    "grade": 1.0,
+    "failed_checks": [],
+    "seconds": 2.6,
+    "final_message": "Wrote output/schedule.csv and output/report.md. Cable: Ib 144.3 A, chosen 50 mm2, Iz 148.5 A, voltage drop 10.55 V (2.64 pct). PASS."
+  },
+  "cooling": {
+    "ok": true,
+    "done": true,
+    "error": null,
+    "requests": 12,
+    "malformed": 0,
+    "model_calls": 11,
+    "grade": 1.0,
+    "failed_checks": [],
+    "seconds": 1.6,
+    "final_message": "Wrote output/report.md and output/results.csv. Cooling: flow 40.7 L/s, chosen option B, pump 10.53 kW, annual 57182 kWh, LCC 378546 USD. PASS."
+  }
+}
